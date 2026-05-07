@@ -1,6 +1,6 @@
 # IPL 2022 Data Analysis Capstone Project
 
-**Target Role:** Data Analyst / Data Scientist  
+**Target Role:** Data Analyst
 **Status:** Ongoing / Continuous Learning  
 
 ## Project Overview
